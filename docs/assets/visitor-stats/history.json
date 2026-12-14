@@ -1,0 +1,62 @@
+{
+  "source": "GitHub REST API: GET /repos/daydream-wjh/mmdetection/traffic/views",
+  "timezone": "UTC",
+  "days": {
+    "2026-11-30": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-01": {
+      "views": 1,
+      "uniques": 1
+    },
+    "2026-12-02": {
+      "views": 1,
+      "uniques": 1
+    },
+    "2026-12-03": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-04": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-05": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-06": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-07": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-08": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-09": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "views": 1,
+      "uniques": 1
+    },
+    "2026-12-11": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "views": 1,
+      "uniques": 1
+    },
+    "2026-12-13": {
+      "views": 0,
+      "uniques": 0
+    }
+  }
+}

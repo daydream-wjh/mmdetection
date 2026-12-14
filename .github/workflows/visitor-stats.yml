@@ -1,0 +1,47 @@
+name: 更新访客统计
+
+# 访客折线图数据来自 GitHub 官方 Traffic API（仅保留最近 14 天明细）。
+# 本工作流每天把最新明细合并进仓库历史，并重新生成亮/暗两套 SVG 折线图。
+# 需要仓库 Actions Secret：TRAFFIC_TOKEN（可读取本仓库 Traffic 的令牌）。
+on:
+  schedule:
+    # UTC 02:23，即北京时间 10:23；GitHub 的定时任务可能略有延迟。
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/visitor-stats.yml"
+      - "scripts/update_visitor_stats.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitor-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 更新访客历史与折线图
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: python3 scripts/update_visitor_stats.py
+
+      - name: 提交并推送变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/assets/visitor-stats
+          if git diff --cached --quiet; then
+            echo "访客数据没有变化，无需提交。"
+            exit 0
+          fi
+          git commit -m "chore: 更新访客统计图表"
+          git push

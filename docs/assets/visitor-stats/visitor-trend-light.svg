@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="372" viewBox="0 0 860 372" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">访客趋势折线图</title>
+  <desc id="chart-desc">2026-11-30 至 2026-12-13（UTC）共 14 天：每日页面浏览量（PV）与每日独立访客数（UV）的折线图。</desc>
+  <defs>
+    <linearGradient id="pv-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0969da" stop-opacity="0.24"/><stop offset="100%" stop-color="#0969da" stop-opacity="0"/></linearGradient>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="859" height="371" rx="16"/></clipPath>
+  </defs>
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+    <rect x="0.5" y="0.5" width="859" height="371" rx="16" fill="#ffffff"/>
+    <g clip-path="url(#card)">
+      <line x1="62" y1="312" x2="830" y2="312" stroke="#c8d1da" stroke-width="1"/>
+      <text x="50" y="316" text-anchor="end" font-size="11" fill="#59636e">0</text>
+      <line x1="62" y1="261" x2="830" y2="261" stroke="#e6eaef" stroke-width="1"/>
+      <text x="50" y="265" text-anchor="end" font-size="11" fill="#59636e">1</text>
+      <line x1="62" y1="210" x2="830" y2="210" stroke="#e6eaef" stroke-width="1"/>
+      <text x="50" y="214" text-anchor="end" font-size="11" fill="#59636e">2</text>
+      <line x1="62" y1="159" x2="830" y2="159" stroke="#e6eaef" stroke-width="1"/>
+      <text x="50" y="163" text-anchor="end" font-size="11" fill="#59636e">3</text>
+      <line x1="62" y1="108" x2="830" y2="108" stroke="#e6eaef" stroke-width="1"/>
+      <text x="50" y="112" text-anchor="end" font-size="11" fill="#59636e">4</text>
+      <path d="M 62 312 L 62 312 L 121.08 261 L 180.15 261 L 239.23 312 L 298.31 312 L 357.38 312 L 416.46 312 L 475.54 312 L 534.62 312 L 593.69 312 L 652.77 261 L 711.85 312 L 770.92 261 L 830 312 L 830 312 Z" fill="url(#pv-area)"/>
+      <polyline points="62,312 121.08,261 180.15,261 239.23,312 298.31,312 357.38,312 416.46,312 475.54,312 534.62,312 593.69,312 652.77,261 711.85,312 770.92,261 830,312" fill="none" stroke="#0969da" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="62,312 121.08,261 180.15,261 239.23,312 298.31,312 357.38,312 416.46,312 475.54,312 534.62,312 593.69,312 652.77,261 711.85,312 770.92,261 830,312" fill="none" stroke="#d97706" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="121.08" cy="261" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="180.15" cy="261" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="652.77" cy="261" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="770.92" cy="261" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="121.08" cy="261" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="180.15" cy="261" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="652.77" cy="261" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="770.92" cy="261" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <text x="62" y="336" text-anchor="middle" font-size="11" fill="#59636e">11-30</text>
+      <text x="121.08" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-01</text>
+      <text x="180.15" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-02</text>
+      <text x="239.23" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-03</text>
+      <text x="298.31" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-04</text>
+      <text x="357.38" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-05</text>
+      <text x="416.46" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-06</text>
+      <text x="475.54" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-07</text>
+      <text x="534.62" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-08</text>
+      <text x="593.69" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-09</text>
+      <text x="652.77" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-10</text>
+      <text x="711.85" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-11</text>
+      <text x="770.92" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-12</text>
+      <text x="830" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-13</text>
+      <text x="34" y="43" font-size="23" font-weight="700" letter-spacing="0.3" fill="#1f2328">访客趋势</text>
+      <text x="34" y="67" font-size="12.5" fill="#59636e">GitHub 官方流量 · 最近 14 天 · 截至 2026-12-13（UTC）</text>
+      <line x1="646" y1="39" x2="666" y2="39" stroke="#0969da" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="656" cy="39" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <text x="674" y="43.5" font-size="12.5" fill="#1f2328">页面浏览</text>
+      <line x1="746" y1="39" x2="766" y2="39" stroke="#d97706" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="756" cy="39" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <text x="774" y="43.5" font-size="12.5" fill="#1f2328">独立访客</text>
+      <text x="830" y="357" text-anchor="end" font-size="11" fill="#59636e">数据来源：GitHub Traffic API · GitHub Actions 每日自动更新</text>
+    </g>
+    <rect x="0.5" y="0.5" width="859" height="371" rx="16" fill="none" stroke="#d0d7de" stroke-width="1"/>
+  </g>
+</svg>
