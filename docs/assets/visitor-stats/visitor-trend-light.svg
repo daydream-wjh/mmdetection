@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="372" viewBox="0 0 860 372" role="img" aria-labelledby="chart-title chart-desc">
   <title id="chart-title">访客趋势折线图</title>
-  <desc id="chart-desc">2026-11-30 至 2026-12-21（UTC）共 22 天：每日页面浏览量（PV）与每日独立访客数（UV）的折线图。</desc>
+  <desc id="chart-desc">2026-11-30 至 2026-12-22（UTC）共 23 天：每日页面浏览量（PV）与每日独立访客数（UV）的折线图。</desc>
   <defs>
     <linearGradient id="pv-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0969da" stop-opacity="0.24"/><stop offset="100%" stop-color="#0969da" stop-opacity="0"/></linearGradient>
     <clipPath id="card"><rect x="0.5" y="0.5" width="859" height="371" rx="16"/></clipPath>
@@ -10,48 +10,48 @@
     <g clip-path="url(#card)">
       <line x1="62" y1="312" x2="830" y2="312" stroke="#c8d1da" stroke-width="1"/>
       <text x="50" y="316" text-anchor="end" font-size="11" fill="#59636e">0</text>
-      <line x1="62" y1="261" x2="830" y2="261" stroke="#e6eaef" stroke-width="1"/>
-      <text x="50" y="265" text-anchor="end" font-size="11" fill="#59636e">1</text>
-      <line x1="62" y1="210" x2="830" y2="210" stroke="#e6eaef" stroke-width="1"/>
-      <text x="50" y="214" text-anchor="end" font-size="11" fill="#59636e">2</text>
-      <line x1="62" y1="159" x2="830" y2="159" stroke="#e6eaef" stroke-width="1"/>
-      <text x="50" y="163" text-anchor="end" font-size="11" fill="#59636e">3</text>
+      <line x1="62" y1="244" x2="830" y2="244" stroke="#e6eaef" stroke-width="1"/>
+      <text x="50" y="248" text-anchor="end" font-size="11" fill="#59636e">2</text>
+      <line x1="62" y1="176" x2="830" y2="176" stroke="#e6eaef" stroke-width="1"/>
+      <text x="50" y="180" text-anchor="end" font-size="11" fill="#59636e">4</text>
       <line x1="62" y1="108" x2="830" y2="108" stroke="#e6eaef" stroke-width="1"/>
-      <text x="50" y="112" text-anchor="end" font-size="11" fill="#59636e">4</text>
-      <path d="M 62 312 L 62 312 L 98.57 261 L 135.14 261 L 171.71 312 L 208.29 312 L 244.86 312 L 281.43 312 L 318 312 L 354.57 312 L 391.14 312 L 427.71 261 L 464.29 312 L 500.86 261 L 537.43 312 L 574 261 L 610.57 312 L 647.14 312 L 683.71 210 L 720.29 210 L 756.86 210 L 793.43 108 L 830 210 L 830 312 Z" fill="url(#pv-area)"/>
-      <polyline points="62,312 98.57,261 135.14,261 171.71,312 208.29,312 244.86,312 281.43,312 318,312 354.57,312 391.14,312 427.71,261 464.29,312 500.86,261 537.43,312 574,261 610.57,312 647.14,312 683.71,210 720.29,210 756.86,210 793.43,108 830,210" fill="none" stroke="#0969da" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <polyline points="62,312 98.57,261 135.14,261 171.71,312 208.29,312 244.86,312 281.43,312 318,312 354.57,312 391.14,312 427.71,261 464.29,312 500.86,261 537.43,312 574,261 610.57,312 647.14,312 683.71,210 720.29,210 756.86,210 793.43,108 830,210" fill="none" stroke="#d97706" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="98.57" cy="261" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="135.14" cy="261" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="427.71" cy="261" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="500.86" cy="261" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="574" cy="261" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="683.71" cy="210" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="720.29" cy="210" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="756.86" cy="210" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="793.43" cy="108" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="830" cy="210" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="98.57" cy="261" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="135.14" cy="261" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="427.71" cy="261" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="500.86" cy="261" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="574" cy="261" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="683.71" cy="210" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="720.29" cy="210" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="756.86" cy="210" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="793.43" cy="108" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
-      <circle cx="830" cy="210" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <text x="50" y="112" text-anchor="end" font-size="11" fill="#59636e">6</text>
+      <path d="M 62 312 L 62 312 L 96.91 278 L 131.82 278 L 166.73 312 L 201.64 312 L 236.55 312 L 271.45 312 L 306.36 312 L 341.27 312 L 376.18 312 L 411.09 278 L 446 312 L 480.91 278 L 515.82 312 L 550.73 278 L 585.64 312 L 620.55 312 L 655.45 244 L 690.36 244 L 725.27 244 L 760.18 176 L 795.09 244 L 830 108 L 830 312 Z" fill="url(#pv-area)"/>
+      <polyline points="62,312 96.91,278 131.82,278 166.73,312 201.64,312 236.55,312 271.45,312 306.36,312 341.27,312 376.18,312 411.09,278 446,312 480.91,278 515.82,312 550.73,278 585.64,312 620.55,312 655.45,244 690.36,244 725.27,244 760.18,176 795.09,244 830,108" fill="none" stroke="#0969da" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="62,312 96.91,278 131.82,278 166.73,312 201.64,312 236.55,312 271.45,312 306.36,312 341.27,312 376.18,312 411.09,278 446,312 480.91,278 515.82,312 550.73,278 585.64,312 620.55,312 655.45,244 690.36,244 725.27,244 760.18,176 795.09,244 830,108" fill="none" stroke="#d97706" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="96.91" cy="278" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="131.82" cy="278" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="411.09" cy="278" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="480.91" cy="278" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="550.73" cy="278" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="655.45" cy="244" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="690.36" cy="244" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="725.27" cy="244" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="760.18" cy="176" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="795.09" cy="244" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="830" cy="108" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="96.91" cy="278" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="131.82" cy="278" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="411.09" cy="278" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="480.91" cy="278" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="550.73" cy="278" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="655.45" cy="244" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="690.36" cy="244" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="725.27" cy="244" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="760.18" cy="176" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="795.09" cy="244" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="830" cy="108" r="2.9" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
       <text x="62" y="336" text-anchor="middle" font-size="11" fill="#59636e">11-30</text>
-      <text x="171.71" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-03</text>
-      <text x="244.86" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-05</text>
-      <text x="354.57" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-08</text>
-      <text x="427.71" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-10</text>
-      <text x="537.43" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-13</text>
-      <text x="647.14" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-16</text>
-      <text x="720.29" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-18</text>
-      <text x="830" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-21</text>
+      <text x="166.73" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-03</text>
+      <text x="271.45" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-06</text>
+      <text x="341.27" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-08</text>
+      <text x="446" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-11</text>
+      <text x="550.73" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-14</text>
+      <text x="620.55" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-16</text>
+      <text x="725.27" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-19</text>
+      <text x="830" y="336" text-anchor="middle" font-size="11" fill="#59636e">12-22</text>
       <text x="34" y="43" font-size="23" font-weight="700" letter-spacing="0.3" fill="#1f2328">访客趋势</text>
-      <text x="34" y="67" font-size="12.5" fill="#59636e">GitHub 官方流量 · 最近 22 天 · 截至 2026-12-21（UTC）</text>
+      <text x="34" y="67" font-size="12.5" fill="#59636e">GitHub 官方流量 · 最近 23 天 · 截至 2026-12-22（UTC）</text>
       <line x1="646" y1="39" x2="666" y2="39" stroke="#0969da" stroke-width="2.6" stroke-linecap="round"/>
       <circle cx="656" cy="39" r="3.2" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
       <text x="674" y="43.5" font-size="12.5" fill="#1f2328">页面浏览</text>
